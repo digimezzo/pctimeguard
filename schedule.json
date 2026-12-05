@@ -4,6 +4,6 @@
   "Wednesday": [{ "start": "15:45", "end": "21:45" }],
   "Thursday": [{ "start": "17:45", "end": "21:45" }],
   "Friday": [{ "start": "13:00", "end": "21:45" }],
-  "Saturday": [{ "start": "18:45", "end": "21:45" }],
+  "Saturday": [{ "start": "16:45", "end": "21:45" }],
   "Sunday": [{ "start": "15:45", "end": "21:45" }]
 }
