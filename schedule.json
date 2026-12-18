@@ -3,7 +3,7 @@
   "Tuesday": [{ "start": "16:45", "end": "22:45" }],
   "Wednesday": [{ "start": "16:45", "end": "22:45" }],
   "Thursday": [{ "start": "16:45", "end": "22:45" }],
-  "Friday": [{ "start": "16:45", "end": "22:45" }],
-  "Saturday": [{ "start": "16:00", "end": "22:45" }],
-  "Sunday": [{ "start": "16:45", "end": "22:45" }]
+  "Friday": [{ "start": "13:45", "end": "22:45" }],
+  "Saturday": [{ "start": "14:45", "end": "22:45" }],
+  "Sunday": [{ "start": "14:45", "end": "22:45" }]
 }
