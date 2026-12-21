@@ -1,9 +1,9 @@
 {
-  "Monday": [{ "start": "16:45", "end": "22:45" }],
-  "Tuesday": [{ "start": "16:45", "end": "22:45" }],
-  "Wednesday": [{ "start": "16:45", "end": "22:45" }],
-  "Thursday": [{ "start": "16:45", "end": "22:45" }],
-  "Friday": [{ "start": "13:45", "end": "22:45" }],
-  "Saturday": [{ "start": "12:45", "end": "22:45" }],
-  "Sunday": [{ "start": "12:45", "end": "22:45" }]
+  "Monday": [{ "start": "14:45", "end": "22:45" }],
+  "Tuesday": [{ "start": "14:45", "end": "22:45" }],
+  "Wednesday": [{ "start": "14:45", "end": "22:45" }],
+  "Thursday": [{ "start": "14:45", "end": "22:45" }],
+  "Friday": [{ "start": "14:45", "end": "22:45" }],
+  "Saturday": [{ "start": "14:45", "end": "22:45" }],
+  "Sunday": [{ "start": "14:45", "end": "22:45" }]
 }
